@@ -9,6 +9,8 @@ Standard library only. Deterministic: the same single line on every run.
 import os
 
 # The entry: one original one-liner.
+# The joke turns the fridge light into a witness: the midnight snack
+# becomes a hostage negotiation, and the hostage is a single pickle.
 # Competition gate: 1-280 UTF-8 characters, exactly one sentence, one line.
 # Length is enforced in main() before anything is written, so a bad
 # edit to this constant can never silently produce an invalid entry.
